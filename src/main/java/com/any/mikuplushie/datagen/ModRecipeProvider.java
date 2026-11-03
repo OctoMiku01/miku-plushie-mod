@@ -4,9 +4,11 @@ import com.any.mikuplushie.registry.ModBlocks;
 import com.any.mikuplushie.registry.ModItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
+import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.RecipeCategory;
-import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.ShapelessRecipeBuilder;
 import net.minecraft.world.item.DyeColor;
@@ -22,8 +24,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
     }
 
     @Override
-    protected RecipeProvider createRecipeProvider(HolderLookup.Provider registryLookup, RecipeOutput exporter) {
-        return new Recipes(registryLookup, exporter);
+    protected RecipeProvider createRecipeProvider(HolderLookup.Provider registryLookup, BootstrapContext<Recipe<?>> recipes, BootstrapContext<Advancement> advancements) {
+        return new Recipes(recipes, advancements);
     }
 
     @Override
@@ -34,8 +36,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
     //SINCE 1.21.2 THE RECIPE HELPERS (shaped, shapeless, has...) LIVE IN A RecipeProvider INSTANCE
     private static class Recipes extends RecipeProvider {
 
-        protected Recipes(HolderLookup.Provider registries, RecipeOutput output) {
-            super(registries, output);
+        //SINCE 26.3 RECIPES AND THEIR ADVANCEMENTS ARE REGISTERED THROUGH BOOTSTRAP CONTEXTS
+        protected Recipes(BootstrapContext<Recipe<?>> recipes, BootstrapContext<Advancement> advancements) {
+            super(recipes, advancements);
         }
 
         @Override

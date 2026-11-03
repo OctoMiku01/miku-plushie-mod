@@ -9,9 +9,11 @@ on:
     push:
         branches:
             - 'fabric-26.2'
+            - 'fabric-26.3'
     pull_request:
         branches:
             - 'fabric-26.2'
+            - 'fabric-26.3'
 
 jobs:
   build:

@@ -55,6 +55,8 @@ import net.minecraft.world.entity.monster.Ghast;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.SwingAnimationType;
+import net.minecraft.world.item.component.SwingAnimation;
 import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
@@ -241,7 +243,7 @@ public class AbstractPlushEntity extends TamableAnimal implements GeoEntity {
                 }
 
                 //ATTACKING
-                else if (this.swinging) {
+                else if (this.isSwinging()) {
                     RawAnimation currentAnimation = state.controller().getCurrentRawAnimation();
 
                     for (RawAnimation animation : ATTACK_ANIMATIONS){
@@ -270,11 +272,9 @@ public class AbstractPlushEntity extends TamableAnimal implements GeoEntity {
         return this.cache;
     }
 
-    //HAND SWING DURATION (MADE OVERRIDABLE BY THE CLASS TWEAKER)
-    @Override
-    public final int getCurrentSwingDuration() {
-        return 10;
-    }
+    //HAND SWING USED FOR THE ATTACK ANIMATIONS (10 TICKS LONG)
+    //SINCE 26.3 THE SWING DURATION IS PART OF THE SWING ITSELF AND IS SYNCED TO THE CLIENTS WITH IT
+    public static final SwingAnimation ATTACK_SWING = new SwingAnimation(SwingAnimationType.WHACK, 10);
 
     //STATIC SOUND PITCH
     @Override
@@ -482,7 +482,6 @@ public class AbstractPlushEntity extends TamableAnimal implements GeoEntity {
     @Override
     public void aiStep() {
         super.aiStep();
-        this.updateSwingTime();
 
         //GET NEARBY SONG PLAYING
         if (

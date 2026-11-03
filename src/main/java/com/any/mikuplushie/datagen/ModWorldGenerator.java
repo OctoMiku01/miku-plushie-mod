@@ -23,13 +23,16 @@ import java.util.concurrent.CompletableFuture;
  * Since 26.1 the "random_patch" feature is gone, patches are made out of placement modifiers instead
  * (count + random_offset + block_predicate_filter), exactly like the vanilla "patch_berry_common" feature.
  * The old patch (8 tries, xz spread 2, y spread 1) is translated 1:1.
+ * <p>
+ * Since 26.3 configured features live in "worldgen/feature", the "simple_block" feature takes the block state
+ * provider directly and "random_offset" was replaced by "offset" with a separate x, y and z distribution.
  */
 public class ModWorldGenerator implements DataProvider {
     private final PackOutput.PathProvider configuredFeatures;
     private final PackOutput.PathProvider placedFeatures;
 
     public ModWorldGenerator(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registriesFuture) {
-        this.configuredFeatures = output.createPathProvider(PackOutput.Target.DATA_PACK, "worldgen/configured_feature");
+        this.configuredFeatures = output.createPathProvider(PackOutput.Target.DATA_PACK, "worldgen/feature");
         this.placedFeatures = output.createPathProvider(PackOutput.Target.DATA_PACK, "worldgen/placed_feature");
     }
 
@@ -39,15 +42,10 @@ public class ModWorldGenerator implements DataProvider {
 
         //CONFIGURED FEATURE: PLACE A SINGLE WILD LEEK
         JsonObject state = new JsonObject();
-        state.addProperty("Name", BuiltInRegistries.BLOCK.getKey(ModBlocks.WILD_LEEK_CROP).toString());
-        JsonObject toPlace = new JsonObject();
-        toPlace.addProperty("type", "minecraft:simple_state_provider");
-        toPlace.add("state", state);
-        JsonObject config = new JsonObject();
-        config.add("to_place", toPlace);
+        state.addProperty("id", BuiltInRegistries.BLOCK.getKey(ModBlocks.WILD_LEEK_CROP).toString());
         JsonObject leek = new JsonObject();
         leek.addProperty("type", "minecraft:simple_block");
-        leek.add("config", config);
+        leek.add("to_place", state);
         futures.add(DataProvider.saveStable(cachedOutput, leek,
             this.configuredFeatures.json(ModConfiguredFeatures.LEEK_KEY.identifier())));
 
@@ -60,10 +58,11 @@ public class ModWorldGenerator implements DataProvider {
         placement.add(heightmap);
         placement.add(modifier("minecraft:biome"));
         placement.add(modifier("minecraft:count", "count", 8));
-        JsonObject randomOffset = modifier("minecraft:random_offset");
-        randomOffset.add("xz_spread", trapezoid(2));
-        randomOffset.add("y_spread", trapezoid(1));
-        placement.add(randomOffset);
+        JsonObject offset = modifier("minecraft:offset");
+        offset.add("x", trapezoid(2));
+        offset.add("y", trapezoid(1));
+        offset.add("z", trapezoid(2));
+        placement.add(offset);
         JsonObject predicate = new JsonObject();
         predicate.addProperty("type", "minecraft:matching_block_tag");
         predicate.addProperty("tag", "minecraft:air");

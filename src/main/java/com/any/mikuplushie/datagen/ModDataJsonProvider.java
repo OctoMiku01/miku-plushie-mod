@@ -57,19 +57,18 @@ public class ModDataJsonProvider implements DataProvider {
         JsonObject plushTrade = trade(stack(Items.EMERALD, 1), stack(ModItems.PLUSH_ITEMS.getFirst(), 1));
         JsonArray modifiers = new JsonArray();
         for (int plush = 1; plush < ModItems.PLUSH_ITEMS.size(); plush++) {
+            //SINCE 26.3 LOOT FUNCTIONS AND CONDITIONS USE "type" AND A FUNCTION TAKES A SINGLE "condition"
             JsonObject chance = new JsonObject();
-            chance.addProperty("condition", "minecraft:random_chance");
+            chance.addProperty("type", "minecraft:random_chance");
             chance.addProperty("chance", 1.0F / (plush + 1));
-            JsonArray conditions = new JsonArray();
-            conditions.add(chance);
 
             JsonObject setItem = new JsonObject();
-            setItem.addProperty("function", "minecraft:set_item");
+            setItem.addProperty("type", "minecraft:set_item");
             setItem.addProperty("item", id(ModItems.PLUSH_ITEMS.get(plush)));
-            setItem.add("conditions", conditions);
+            setItem.add("condition", chance);
             modifiers.add(setItem);
         }
-        plushTrade.add("given_item_modifiers", modifiers);
+        plushTrade.add("given_item_modifier", modifiers);
         futures.add(save(cachedOutput, this.trades.json(randomPlush), plushTrade));
 
         futures.add(save(cachedOutput, this.tradeTags.json(Identifier.withDefaultNamespace("wandering_trader/common")),

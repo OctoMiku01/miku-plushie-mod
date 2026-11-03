@@ -1,5 +1,6 @@
 package com.any.mikuplushie.entity.goals;
 
+import com.any.mikuplushie.entity.AbstractPlushEntity;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.LivingEntity;
@@ -21,7 +22,7 @@ public class MikuDelayedAttackGoal extends MeleeAttackGoal {
     protected void checkAndPerformAttack(LivingEntity target) {
         if (this.canPerformAttack(target)) {
             this.resetAttackCooldown();
-            this.mob.swing(InteractionHand.MAIN_HAND);
+            this.mob.swing(InteractionHand.MAIN_HAND, AbstractPlushEntity.ATTACK_SWING);
             this.target = target;
             this.mikuAttacking = true;
         }

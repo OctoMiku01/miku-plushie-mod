@@ -1,15 +1,16 @@
-## Miku Plushies 2.0.5 for Minecraft 26.2 (Fabric)
+## Miku Plushies 2.0.5 for Minecraft 26.3 (Fabric)
 
-Independent fork of [4nyNoob/miku-plushie-mod](https://github.com/4nyNoob/miku-plushie-mod) for Minecraft 26.2, developed separately from the original project. Please report problems with this fork [here](https://github.com/OctoMiku01/miku-plushie-mod/issues), not in the original project.
+Independent fork of [4nyNoob/miku-plushie-mod](https://github.com/4nyNoob/miku-plushie-mod) for Minecraft 26.3, developed separately from the original project. Please report problems with this fork [here](https://github.com/OctoMiku01/miku-plushie-mod/issues), not in the original project.
 
 ### Requirements
-- Minecraft 26.2
-- Fabric Loader 0.19.5 or newer
-- Fabric API 0.161.0+26.2 or newer
-- GeckoLib 5.5.5 or newer (Fabric)
+- Minecraft 26.3
+- Fabric Loader 0.20.1 or newer
+- Fabric API 0.165.0+26.3 or newer
+- GeckoLib 5.5.7 or newer (Fabric)
 - Java 25
 
 ### Changes
+- Ported to Minecraft 26.3 (same features as 2.0.5 for 26.2)
 - This fork is now developed independently of the original project: the mod links this repository as homepage, sources and issue tracker, so please report problems with this fork [here](https://github.com/OctoMiku01/miku-plushie-mod/issues). Tools that read the mod's metadata, like mod list synchronizers, find its releases this way.
 
 ### Previous changes (2.0.4)

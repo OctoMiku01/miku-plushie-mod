@@ -4,7 +4,7 @@
 > It is not affiliated with or supported by the original author: please report problems with this fork [here](https://github.com/OctoMiku01/miku-plushie-mod/issues), not in the original project.
 
 > [!NOTE]
-> **AI disclaimer:** The port of this mod to Minecraft 26.2 (branch `fabric-26.2`) was created with the help of AI (Claude by Anthropic).
+> **AI disclaimer:** The ports of this mod to Minecraft 26.2 (branch `fabric-26.2`) and 26.3 (branch `fabric-26.3`) were created with the help of AI (Claude by Anthropic).
 > The code was generated and adjusted with AI assistance and has been tested only to a limited extent, so it may contain bugs or behave differently from the original mod.
 > All original assets, models, textures, sounds and the mod concept belong to the original author, 4nyNoob.
 
