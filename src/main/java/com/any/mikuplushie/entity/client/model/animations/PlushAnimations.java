@@ -25,7 +25,9 @@ public class PlushAnimations {
         //HEALTH DISPLAY
         float healthFactor = state.getOrDefaultGeckolibData(AbstractPlushRender.HEALTH_FACTOR, 1F);
         int bendAmount = 25;
-        float healthBend = ((healthFactor) - 1) * bendAmount;
+        // Positive in GeckoLib 5 (negative in the 1.21.1 code): the body tilts forward when hurt,
+        // head and arms are children of the body and counter-rotate to stay upright
+        float healthBend = (1 - healthFactor) * bendAmount;
 
         boolean dancingOrAttacking = state.getOrDefaultGeckolibData(AbstractPlushRender.SONG_PLAYING, false)
             || state.getOrDefaultGeckolibData(DataTickets.SWINGING_ARM, false);
