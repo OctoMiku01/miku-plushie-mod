@@ -1,4 +1,6 @@
-## Miku Plushies 2.0.6 for Minecraft 26.3 (Fabric)
+## Miku Plushies 2.0.7-pre.1 for Minecraft 26.3 (Fabric)
+
+> **Pre-release:** For testing before 2.0.7. Back up your world before updating.
 
 Independent fork of [4nyNoob/miku-plushie-mod](https://github.com/4nyNoob/miku-plushie-mod) for Minecraft 26.3, developed separately from the original project. Please report problems with this fork [here](https://github.com/OctoMiku01/miku-plushie-mod/issues), not in the original project.
 
@@ -10,6 +12,13 @@ Independent fork of [4nyNoob/miku-plushie-mod](https://github.com/4nyNoob/miku-p
 - Java 25
 
 ### Changes
+- Fixed `EatLeekGoal` when `mob_griefing` is `false`: Miku now heals (+4 HP) and stops eating instead of looping endlessly while leaving the crop intact (upstream `9e71392a`)
+- Added `minecraft:crops` and `minecraft:maintains_farmland` block tags for `miku-plushie:leek_crop` (upstream `6d4f4c12`)
+- Added 12 collect-them-all advancements (`craft_*`, `collect_miku`, `collect_teto`, `collect_every_plush`) with translations in `en_us`, `pt_br`, `zh_cn` and `de_de`, adapted to the Minecraft 26.3 advancement API (upstream `fafd2903`, `dbea95a5`, `d23b5f1d`, PR #29)
+- Hardened plush entity matching in `ModUtil` using `split("_plush")[0]` and `.equals(...)` instead of substring matching (upstream `59ed898a`)
+- Mod ID remains **`miku-plushie`** (safe for existing worlds; no switch to upstream 3.0.0's `miku_plushie` mod ID). Leek worldgen rarity (`chance: 8`) is unchanged.
+
+### Previous changes (2.0.6)
 - Fixed hurt plushies leaning backwards: plushies below full health now bend forward again, as intended (the direction was flipped by the GeckoLib 5 port)
 
 ### Previous changes (2.0.5)
