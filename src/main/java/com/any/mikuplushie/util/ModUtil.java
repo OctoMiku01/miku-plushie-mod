@@ -42,20 +42,19 @@ public class ModUtil {
     }
 
     public static String getEntityNameFromBlockId(String blockId){
-        String[] blockIdWords = blockId.split("_");
-        return blockIdWords[0] + "_" + blockIdWords[1];
+        return getFirstNameFromBlockId(blockId) + "_plush";
     }
 
     public static String getFirstNameFromBlockId(String blockId){
-        String[] blockIdWords = blockId.split("_");
-        return blockIdWords[0];
+        return blockId.split("_plush")[0];
     }
 
-    //ALL PLUSH ENTITY TYPES WHOSE ID CONTAINS THE GIVEN NAME
+    //ALL PLUSH ENTITY TYPES WHOSE ID MATCHES THE GIVEN BLOCK OR ENTITY NAME
     public static List<EntityType<? extends AbstractPlushEntity>> getPlushEntityTypes(String entityName){
+        String plushName = getFirstNameFromBlockId(entityName);
         List<EntityType<? extends AbstractPlushEntity>> entityTypes = new ArrayList<>();
         for (EntityType<? extends AbstractPlushEntity> entityType : ModEntities.PLUSH_ENTITIES) {
-            if (getEntityId(entityType).contains(entityName)) {
+            if (getFirstNameFromBlockId(getEntityId(entityType)).equals(plushName)) {
                 entityTypes.add(entityType);
             }
         }

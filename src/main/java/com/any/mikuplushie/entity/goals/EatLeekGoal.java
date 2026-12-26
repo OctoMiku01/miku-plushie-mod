@@ -106,9 +106,10 @@ public class EatLeekGoal extends Goal {
                     if (this.canGrief()) {
                         this.world.levelEvent(LevelEvent.PARTICLES_DESTROY_BLOCK, blockPos2, Block.getId(ModBlocks.LEEK_CROP.defaultBlockState()));
                         this.world.setBlock(blockPos2, Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS);
-                        this.miku.setEatingLeek(false);
-                        this.miku.heal(4);
                     }
+                    //HEAL AND STOP EATING EVEN WHEN MOB_GRIEFING IS FALSE SO MIKU DOES NOT LOOP FOREVER
+                    this.miku.setEatingLeek(false);
+                    this.miku.heal(4);
                     this.miku.ate();
                 }
             }

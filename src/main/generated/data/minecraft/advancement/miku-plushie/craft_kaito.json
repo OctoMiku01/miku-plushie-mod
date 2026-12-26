@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:miku-plushie/craft_miku",
+  "criteria": {
+    "craft_kaito": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:kaito_plush"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.miku-plushie.craft_kaito.description"
+    },
+    "icon": {
+      "id": "miku-plushie:kaito_plush"
+    },
+    "title": {
+      "translate": "advancements.miku-plushie.craft_kaito.title"
+    }
+  },
+  "requirements": [
+    [
+      "craft_kaito"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

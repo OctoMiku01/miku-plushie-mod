@@ -223,6 +223,40 @@
 
   "item.group.miku_plushies": "Mikus!!",
 
+  "advancements.miku-plushie.collect_every_plush.title": "Dedicação Vocalizada!!",
+  "advancements.miku-plushie.collect_every_plush.description": "Colecione todas as Pelúcias!",
+
+  "advancements.miku-plushie.craft_miku.title": "Pelúcias da Miku!",
+  "advancements.miku-plushie.craft_miku.description": "Fabrique a Pelúcia da Miku",
+  "advancements.miku-plushie.collect_miku.title": "O Mundo é Meu!!",
+  "advancements.miku-plushie.collect_miku.description": "Colecione todas as Pelúcias da Miku",
+
+  "advancements.miku-plushie.craft_teto.title": "A Destruidora de Baguetes!!",
+  "advancements.miku-plushie.craft_teto.description": "Fabrique a Pelúcia da Teto",
+  "advancements.miku-plushie.collect_teto.title": "Mais Baguetes!",
+  "advancements.miku-plushie.collect_teto.description": "Colecione todas as Pelúcias da Teto",
+
+  "advancements.miku-plushie.craft_akita_neru.title": "Aquela, A Amarela!!",
+  "advancements.miku-plushie.craft_akita_neru.description": "Fabrique a Pelúcia da Neru",
+
+  "advancements.miku-plushie.craft_luka.title": "\uD83C\uDF9CComo um Imã\uD83C\uDF9C",
+  "advancements.miku-plushie.craft_luka.description": "Fabrique a Pelúcia da Luka",
+
+  "advancements.miku-plushie.craft_gumi.title": "Não Me Chamo Megpoid",
+  "advancements.miku-plushie.craft_gumi.description": "Fabrique a Pelúcia da Gumi",
+
+  "advancements.miku-plushie.craft_rin_len.title": "Dois Por Um!",
+  "advancements.miku-plushie.craft_rin_len.description": "Fabrique As Pelúcias da Rin e do Len",
+
+  "advancements.miku-plushie.craft_kaito.title": "Fracasso Mais Amado <3",
+  "advancements.miku-plushie.craft_kaito.description": "Fabrique a Pelúcia do Kaito",
+
+  "advancements.miku-plushie.craft_meiko.title": "Vocamamãe",
+  "advancements.miku-plushie.craft_meiko.description": "Fabrique a Pelúcia da Meiko",
+
+  "advancements.miku-plushie.craft_aiko.title": "Joguinho! Cadê?",
+  "advancements.miku-plushie.craft_aiko.description": "Fabrique a Pelúcia da Aiko",
+
 
 
   "item.miku-plushie.canudinho": "Canudinho",
