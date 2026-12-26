@@ -1,0 +1,203 @@
+{
+  "parent": "minecraft:miku-plushie/craft_teto",
+  "criteria": {
+    "collect_teto_plush": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_birdbrain": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_birdbrain"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_dont_believe_in_t": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_dont_believe_in_t"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_liar_dancer": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_liar_dancer"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_lobster": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_lobster"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_mesmerizer": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_mesmerizer"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_pppp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_pppp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_regret_rock": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_regret_rock"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_shadow": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_shadow"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_shrimp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_shrimp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_some_more_of_that_song": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_some_more_of_that_song"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_spoken_for": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_spoken_for"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_synthv": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_synthv"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "collect_teto_plush_whatchacallitsname": {
+      "conditions": {
+        "items": [
+          {
+            "items": "miku-plushie:teto_plush_whatchacallitsname"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.miku-plushie.collect_teto.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "miku-plushie:teto_plush"
+    },
+    "title": {
+      "translate": "advancements.miku-plushie.collect_teto.title"
+    }
+  },
+  "requirements": [
+    [
+      "collect_teto_plush"
+    ],
+    [
+      "collect_teto_plush_mesmerizer"
+    ],
+    [
+      "collect_teto_plush_shadow"
+    ],
+    [
+      "collect_teto_plush_birdbrain"
+    ],
+    [
+      "collect_teto_plush_regret_rock"
+    ],
+    [
+      "collect_teto_plush_dont_believe_in_t"
+    ],
+    [
+      "collect_teto_plush_liar_dancer"
+    ],
+    [
+      "collect_teto_plush_whatchacallitsname"
+    ],
+    [
+      "collect_teto_plush_some_more_of_that_song"
+    ],
+    [
+      "collect_teto_plush_lobster"
+    ],
+    [
+      "collect_teto_plush_synthv"
+    ],
+    [
+      "collect_teto_plush_spoken_for"
+    ],
+    [
+      "collect_teto_plush_pppp"
+    ],
+    [
+      "collect_teto_plush_shrimp"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

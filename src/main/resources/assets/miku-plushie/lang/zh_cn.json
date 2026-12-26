@@ -223,6 +223,40 @@
 
   "item.group.miku_plushies": "Mikus!!",
 
+  "advancements.miku-plushie.collect_every_plush.title": "歌声全开！！",
+  "advancements.miku-plushie.collect_every_plush.description": "收集所有玩偶！",
+
+  "advancements.miku-plushie.craft_miku.title": "初音玩偶！",
+  "advancements.miku-plushie.craft_miku.description": "制作一个初音玩偶",
+  "advancements.miku-plushie.collect_miku.title": "世界属于我！",
+  "advancements.miku-plushie.collect_miku.description": "收集所有初音玩偶",
+
+  "advancements.miku-plushie.craft_teto.title": "法棍破坏者！",
+  "advancements.miku-plushie.craft_teto.description": "制作一个重音玩偶",
+  "advancements.miku-plushie.collect_teto.title": "再来更多法棍！！",
+  "advancements.miku-plushie.collect_teto.description": "收集所有重音玩偶",
+
+  "advancements.miku-plushie.craft_akita_neru.title": "黄色的那个！！",
+  "advancements.miku-plushie.craft_akita_neru.description": "制作一个亚北玩偶",
+
+  "advancements.miku-plushie.craft_luka.title": "\uD83C\uDF9C宛如磁石一般\uD83C\uDF9C",
+  "advancements.miku-plushie.craft_luka.description": "制作一个巡音玩偶",
+
+  "advancements.miku-plushie.craft_gumi.title": "不叫 Megpoid",
+  "advancements.miku-plushie.craft_gumi.description": "制作一个GUMI玩偶",
+
+  "advancements.miku-plushie.craft_rin_len.title": "买一送一！",
+  "advancements.miku-plushie.craft_rin_len.description": "制作镜音铃和镜音连玩偶",
+
+  "advancements.miku-plushie.craft_kaito.title": "最受宠的失败作 <3",
+  "advancements.miku-plushie.craft_kaito.description": "制作一个KAITO玩偶",
+
+  "advancements.miku-plushie.craft_meiko.title": "Vocaloid 之母",
+  "advancements.miku-plushie.craft_meiko.description": "制作一个MEIKO玩偶",
+
+  "advancements.miku-plushie.craft_aiko.title": "游戏！在哪？",
+  "advancements.miku-plushie.craft_aiko.description": "制作一个Aiko玩偶",
+
 
 
   "item.miku-plushie.canudinho": "小吸管",

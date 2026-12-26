@@ -1,5 +1,39 @@
 {
   "entity.miku-plushie.mode.follow": "%s folgt dir",
   "entity.miku-plushie.mode.sit": "%s sitzt",
-  "entity.miku-plushie.mode.wander": "%s läuft frei herum"
+  "entity.miku-plushie.mode.wander": "%s läuft frei herum",
+
+  "advancements.miku-plushie.collect_every_plush.title": "Vokalisierte Hingabe!!",
+  "advancements.miku-plushie.collect_every_plush.description": "Sammle alle Plüschis!",
+
+  "advancements.miku-plushie.craft_miku.title": "Miku-Plüschis!",
+  "advancements.miku-plushie.craft_miku.description": "Stelle ein Miku-Plüschi her",
+  "advancements.miku-plushie.collect_miku.title": "Die Welt gehört mir!",
+  "advancements.miku-plushie.collect_miku.description": "Sammle alle Miku-Plüschis",
+
+  "advancements.miku-plushie.craft_teto.title": "Die Baguette-Zerstörerin!",
+  "advancements.miku-plushie.craft_teto.description": "Stelle ein Teto-Plüschi her",
+  "advancements.miku-plushie.collect_teto.title": "Mehr Baguettes!!",
+  "advancements.miku-plushie.collect_teto.description": "Sammle alle Teto-Plüschis",
+
+  "advancements.miku-plushie.craft_akita_neru.title": "Die Gelbe!!",
+  "advancements.miku-plushie.craft_akita_neru.description": "Stelle ein Neru-Plüschi her",
+
+  "advancements.miku-plushie.craft_luka.title": "\uD83C\uDF9CWie ein Magnet\uD83C\uDF9C",
+  "advancements.miku-plushie.craft_luka.description": "Stelle ein Luka-Plüschi her",
+
+  "advancements.miku-plushie.craft_gumi.title": "Heißt nicht Megpoid",
+  "advancements.miku-plushie.craft_gumi.description": "Stelle ein Gumi-Plüschi her",
+
+  "advancements.miku-plushie.craft_rin_len.title": "Zwei zum Preis von einem!",
+  "advancements.miku-plushie.craft_rin_len.description": "Stelle ein Rin- und ein Len-Plüschi her",
+
+  "advancements.miku-plushie.craft_kaito.title": "Der beliebteste Versager <3",
+  "advancements.miku-plushie.craft_kaito.description": "Stelle ein Kaito-Plüschi her",
+
+  "advancements.miku-plushie.craft_meiko.title": "Vocaloid-Mama",
+  "advancements.miku-plushie.craft_meiko.description": "Stelle ein Meiko-Plüschi her",
+
+  "advancements.miku-plushie.craft_aiko.title": "Spiele! Wo?",
+  "advancements.miku-plushie.craft_aiko.description": "Stelle ein Aiko-Plüschi her"
 }
