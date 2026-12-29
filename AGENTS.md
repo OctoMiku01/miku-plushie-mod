@@ -39,7 +39,7 @@ Unabhängiger Fabric-Fork von [`4nyNoob/miku-plushie-mod`](https://github.com/4n
   - `fabric-26.2`: MC 26.2 (zuletzt `2.0.7-pre.1-26.2`) – aktive Spielversion des Nutzers, wird parallel gepflegt.
 - **Versionierung:** Neue Änderungen bekommen eigene Versionsnummern (kein Tag-Verschieben/Re-Release).
 - **Release-Workflow (`.github/workflows/release.yml`):** Wird durch Tag-Push `v*` ausgelöst, baut mit Java 25 und veröffentlicht `build/libs/miku-plushie-*[0-9].jar` mit `.github/release-notes.md`.
-- **Nacharbeit bei Releases:** GitHub markiert den zuletzt abgeschlossenen Workflow-Run als `Latest`, und `release.yml` setzt kein `prerelease: true`. Nach dem Tag-Push ggf. per `gh release edit` (`--prerelease` bzw. `--latest` auf das aktuelle 26.3-Stable-Release) korrigieren.
+- **Nacharbeit bei Releases:** GitHub markiert den zuletzt abgeschlossenen Workflow-Run als `Latest`, und `release.yml` setzt kein `prerelease: true`. Nach dem Tag-Push ggf. per `gh release edit -R OctoMiku01/miku-plushie-mod` (`--prerelease` bzw. `--latest` auf das aktuelle 26.3-Stable-Release; wegen `upstream`-Remote explizit `-R` angeben) korrigieren.
 
 ## Wichtige Konventionen & Besonderheiten
 
