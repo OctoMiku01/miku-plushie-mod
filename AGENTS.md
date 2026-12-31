@@ -43,6 +43,7 @@ Unabhängiger Fabric-Fork von [`4nyNoob/miku-plushie-mod`](https://github.com/4n
 
 ## Wichtige Konventionen & Besonderheiten
 
+- **`AGENTS.md` immer mitpflegen:** Sie ist die geräteübergreifende Erinnerung für dieses Projekt. Bei jeder Änderung an Architektur, Befehlen, Versionen, Branches, Entscheidungen oder Stolperfallen im selben Commit aktualisieren und Veraltetes ersetzen statt nur anzuhängen; keine Secrets oder privaten Daten eintragen. Gepusht wird nur nach Freigabe des Nutzers.
 - **Welt-Kompatibilität zu 26.2 wahren:** Mod-ID bleibt strikt **`miku-plushie`** (kein Wechsel auf das Upstream-3.0.0-MultiLoader-Schema mit `miku_plushie`), und `leek_placed.json` behält `chance: 8`. Upstream-Fixes/Features werden nur selektiv gebackportet.
 - **Handgeschriebene JSON-Provider:** Bei Minecraft-Updates die direkt erzeugten JSON-Strukturen in `ModDataJsonProvider` und `ModWorldGenerator` gegen Vanilla-Formate prüfen (z. B. 26.3-Änderungen bei `SwingAnimation`, `worldgen/feature`, Loot `type`/`condition`, Trades `given_item_modifier`).
 - **Workflow-Tags & Push:** Tags auf Commits mit `.github/workflows/`-Änderungen per `git push` (nicht per `gh` ohne `workflow`-Scope) pushen. Erst lokal testen, nur nach ausdrücklicher Freigabe pushen/releasen.
